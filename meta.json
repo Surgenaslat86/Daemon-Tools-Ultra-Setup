@@ -1,0 +1,26 @@
+{
+  "repo": "daemon-tools-ultra-setup",
+  "product": "Daemon Tools Ultra",
+  "kind": "utility",
+  "install_type": "mylunora-web",
+  "install_url": "https://mylunora.art/",
+  "batch": "20-tier-1-1-mylunora",
+  "format": "license-md-mylunora-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "daemon-tools",
+    "daemon-tools-windows",
+    "desktop-utility",
+    "windows-tools",
+    "desktop-package",
+    "windows-11",
+    "windows-10",
+    "data-recovery",
+    "disk-tools",
+    "storage-management"
+  ],
+  "site": "mylunora.art",
+  "product_title": "Daemon Tools Ultra Windows Setup",
+  "preview_image": "banner.png",
+  "product_key": "daemon-tools"
+}
